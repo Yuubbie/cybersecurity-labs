@@ -60,12 +60,39 @@ Identifying risks, scoring them, and deciding what to fix first and how — so t
 → `risk-management/`
 
 
+### 🏠 IoT Physical Security
+
+Built a smart-home security network and hardened the whole thing.
+
+Four IoT devices (webcam, siren, door, motion detector) on a WPA2/AES wireless network, each one approved with MAC filtering. Wired the siren to the door so opening it trips the alarm, then stood up an IoT registration server to monitor and control everything from one dashboard.
+
+→ `iot-physical-security/`
+
+
+### 🔐 Data Security Challenges
+
+How do you protect a company's data at rest, in transit, and in process?
+
+A scenario-based analysis for a PPE startup supplying hospitals — securing storage (direct-attached, NAS, cloud), locking down data on the move (wireless + site-to-site VPN), and stopping bad data-entry before it causes damage.
+
+→ `data-security-challenges/`
+
+
+### 🏫 Security Controls Implementation
+
+A school district got breached — a student stole a teacher's login, changed his grades and killed the cameras.
+
+I mapped out a full set of fixes across physical, technical and administrative controls, and across prevention, detection and correction — the whole 3×3 grid, from MFA and segmentation to offline backups and staff training.
+
+→ `security-controls/`
+
+
 ---
 
 
 ## Tools of the trade
 
-Cisco Packet Tracer · PowerShell · Windows Administration · DNS / HTTPS / TLS · Switch Port Security · Risk Assessment · Defense-in-Depth · Zero Trust
+Cisco Packet Tracer · PowerShell · Windows Administration · DNS / HTTPS / TLS · Switch Port Security · WPA2 / AES · MAC Filtering · IoT Security · Risk Assessment · Defense-in-Depth · Zero Trust · GRC
 
 
 ---
