@@ -87,12 +87,21 @@ I mapped out a full set of fixes across physical, technical and administrative c
 → `security-controls/`
 
 
+### 🕵️ Wireshark SOC Investigation
+
+Someone reported unusual traffic to a company server — so I opened the packet capture and ran a real SOC investigation.
+
+Found an attacker port-scanning the server, finding SSH (port 22) open and brute-forcing it — then caught a second problem: an internal machine quietly uploading a 256 KB file out to an external server over HTTP. Read it all straight from the packets, right down to following the TCP stream, then wrote up the findings, indicators of compromise and the response plan.
+
+→ `wireshark-soc-investigation/`
+
+
 ---
 
 
 ## Tools of the trade
 
-Cisco Packet Tracer · PowerShell · Windows Administration · DNS / HTTPS / TLS · Switch Port Security · WPA2 / AES · MAC Filtering · IoT Security · Risk Assessment · Defense-in-Depth · Zero Trust · GRC
+Cisco Packet Tracer · Wireshark · Packet Analysis · PowerShell · Windows Administration · DNS / HTTPS / TLS · Switch Port Security · WPA2 / AES · MAC Filtering · IoT Security · Risk Assessment · Defense-in-Depth · Zero Trust · Incident Response · GRC
 
 
 ---
