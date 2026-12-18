@@ -96,12 +96,23 @@ Found an attacker port-scanning the server, finding SSH (port 22) open and brute
 → `wireshark-soc-investigation/`
 
 
+### 🔎 Web Application Security Assessment
+
+Took a real web app, a requisition and approval platform (the system that controls how an organization raises, approves and pays for its spending), and tested it the way an attacker would. Then I opened the hood and read the actual backend code, to check the locks were real and not just painted on.
+
+Three stages, each with more access than the last: first as a total stranger with no login, then as a logged in staff member trying to grab power I should not have, then straight into the database rules and the functions that move money, read line by line. I came in expecting a list of holes. On the server side I did not find an exploitable one, and the report shows exactly why, plus the small hardening wins and a clear roadmap for the next pass.
+
+Client details are redacted here. This is the portfolio version.
+
+→ `web-app-security-assessment/`
+
+
 ---
 
 
 ## Tools of the trade
 
-Cisco Packet Tracer · Wireshark · Packet Analysis · PowerShell · Windows Administration · DNS / HTTPS / TLS · Switch Port Security · WPA2 / AES · MAC Filtering · IoT Security · Risk Assessment · Defense-in-Depth · Zero Trust · Incident Response · GRC
+Cisco Packet Tracer · Wireshark · Packet Analysis · PowerShell · Windows Administration · DNS / HTTPS / TLS · Switch Port Security · WPA2 / AES · MAC Filtering · IoT Security · Risk Assessment · Defense-in-Depth · Zero Trust · Incident Response · Web Application Security · Access Control / IDOR · Row-Level Security · Authentication Testing · HTTP Security Headers · OWASP · GRC
 
 
 ---
